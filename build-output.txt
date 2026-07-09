@@ -1,0 +1,107 @@
+
+> sprintly@0.1.0 build
+> next build
+
+   ▲ Next.js 14.1.0
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+Compiler edge-server unexpectedly exited with code: null and signal: SIGTERM
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/20) ...
+API Error: o [Error]: Dynamic server usage: Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at u (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:4059)
+    at c (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:1541)
+    at a (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\stats\route.js:1:2382)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\auth\me\route.js:1:942
+    at o (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\stats\route.js:1:3121)
+    at l (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\auth\me\route.js:1:911)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\next-server\app-route.runtime.prod.js:6:42490
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\server\lib\trace\tracer.js:133:36
+    at NoopContextManager.with (C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\@opentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\@opentelemetry\api\index.js:1:518) {
+  description: "Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+   Generating static pages (5/20) 
+API Error: o [Error]: Dynamic server usage: Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at u (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:4059)
+    at c (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:1541)
+    at a (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\users\route.js:1:1756)
+    at o (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\users\route.js:1:1839)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\users\route.js:1:936
+    at s (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\auth\login\route.js:1:2470)
+    at d (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\users\route.js:1:911)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\next-server\app-route.runtime.prod.js:6:42490
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\server\lib\trace\tracer.js:133:36
+    at NoopContextManager.with (C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\@opentelemetry\api\index.js:1:7062) {
+  description: "Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+API Error: n [Error]: Dynamic server usage: Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at s (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\225.js:1:82989)
+    at c (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:1541)
+    at n (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\tasks\route.js:1:3730)
+    at i (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\tasks\route.js:1:3813)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\activity\route.js:1:936
+    at i (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\auth\signup\route.js:1:2724)
+    at l (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\activity\route.js:1:911)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\next-server\app-route.runtime.prod.js:6:42490
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\server\lib\trace\tracer.js:133:36
+    at NoopContextManager.with (C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\@opentelemetry\api\index.js:1:7062) {
+  description: "Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+API Error: o [Error]: Dynamic server usage: Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at u (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:4059)
+    at c (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\chunks\439.js:1:1541)
+    at a (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\users\route.js:1:1756)
+    at o (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\users\route.js:1:1839)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\stats\route.js:1:1052
+    at s (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\auth\login\route.js:1:2470)
+    at d (C:\Users\kamak\OneDrive\Desktop\sprintly\.next\server\app\api\stats\route.js:1:1027)
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\next-server\app-route.runtime.prod.js:6:42490
+    at C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\server\lib\trace\tracer.js:133:36
+    at NoopContextManager.with (C:\Users\kamak\OneDrive\Desktop\sprintly\node_modules\next\dist\compiled\@opentelemetry\api\index.js:1:7062) {
+  description: "Page couldn't be rendered statically because it used `cookies`. See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+   Generating static pages (10/20) 
+   Generating static pages (15/20) 
+ ✓ Generating static pages (20/20) 
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    138 B          84.7 kB
+├ ○ /_not-found                          887 B          85.4 kB
+├ λ /api/activity                        0 B                0 B
+├ λ /api/auth/login                      0 B                0 B
+├ λ /api/auth/logout                     0 B                0 B
+├ λ /api/auth/me                         0 B                0 B
+├ λ /api/auth/signup                     0 B                0 B
+├ λ /api/board/reset                     0 B                0 B
+├ λ /api/comments                        0 B                0 B
+├ λ /api/import                          0 B                0 B
+├ λ /api/stats                           0 B                0 B
+├ λ /api/stream                          0 B                0 B
+├ λ /api/tasks                           0 B                0 B
+├ λ /api/tasks/[id]                      0 B                0 B
+├ λ /api/tasks/move                      0 B                0 B
+├ λ /api/users                           0 B                0 B
+├ ○ /board                               24 kB           120 kB
+├ ○ /dashboard                           107 kB          203 kB
+└ ○ /login                               1.44 kB          86 kB
++ First Load JS shared by all            84.5 kB
+  ├ chunks/69-e73ea6d7e29ad9a6.js        29 kB
+  ├ chunks/fd9d1056-db2ab1e6e614d1e7.js  53.4 kB
+  └ other shared chunks (total)          2.1 kB
+
+
+ƒ Middleware                             49.3 kB
+
+○  (Static)   prerendered as static content
+λ  (Dynamic)  server-rendered on demand using Node.js
+
